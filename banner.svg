@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Hafizur Rahman Chowdhury, Medical Physicist and Biomedical Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050d24"/>
+      <stop offset="0.55" stop-color="#081735"/>
+      <stop offset="1" stop-color="#0a1f45"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.65" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ef4444" stop-opacity="0.35"/>
+      <stop offset="0.5" stop-color="#f97316" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+
+  <!-- planning grid -->
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <path d="M80 0V320M160 0V320M240 0V320M320 0V320M400 0V320M480 0V320M560 0V320M640 0V320M720 0V320M800 0V320M880 0V320M960 0V320M1040 0V320M1120 0V320M1200 0V320"/>
+    <path d="M0 64H1280M0 128H1280M0 192H1280M0 256H1280"/>
+  </g>
+
+  <!-- isodose contours, right side -->
+  <g transform="translate(1015 160)">
+    <circle r="190" fill="url(#glow)"/>
+    <g fill="none" stroke-width="2.4">
+      <path d="M-235,-18 C-220,-118 -120,-178 -18,-168 C96,-157 205,-105 228,-12 C248,72 165,148 48,166 C-78,185 -218,92 -235,-18 Z" stroke="#8b5cf6"/>
+      <path d="M-198,-14 C-186,-96 -100,-146 -14,-138 C82,-129 172,-86 191,-10 C208,58 138,122 40,137 C-66,153 -183,76 -198,-14 Z" stroke="#3b82f6"/>
+      <path d="M-162,-10 C-152,-76 -80,-116 -10,-109 C68,-102 140,-68 155,-8 C169,46 112,97 32,109 C-54,122 -149,60 -162,-10 Z" stroke="#22c55e"/>
+      <path d="M-128,-7 C-120,-58 -62,-88 -7,-82 C53,-77 110,-51 122,-5 C132,36 88,74 25,83 C-42,93 -118,46 -128,-7 Z" stroke="#eab308"/>
+      <path d="M-96,-4 C-90,-42 -46,-64 -5,-59 C40,-55 82,-37 91,-3 C98,27 66,54 19,61 C-32,68 -88,34 -96,-4 Z" stroke="#f97316"/>
+      <path d="M-64,-2 C-60,-27 -30,-42 -3,-38 C27,-35 54,-24 60,-1 C65,18 43,36 13,40 C-21,45 -59,22 -64,-2 Z" stroke="#ef4444" stroke-width="3"/>
+    </g>
+    <!-- PTV outline -->
+    <path d="M-46,-30 C-18,-48 34,-42 48,-16 C60,8 38,38 4,42 C-30,46 -58,18 -56,-6 C-55,-16 -52,-24 -46,-30 Z" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="7 6" stroke-opacity="0.9"/>
+    <!-- isocentre crosshair -->
+    <g stroke="#fbbf24" stroke-width="1.6" stroke-opacity="0.95">
+      <path d="M-260 0H260M0 -170V170"/>
+      <circle r="7" fill="none"/>
+      <circle r="2.2" fill="#fbbf24" stroke="none"/>
+    </g>
+    <!-- isodose labels -->
+    <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">
+      <text x="-238" y="-34" fill="#a78bfa">10%</text>
+      <text x="-166" y="-96" fill="#4ade80">50%</text>
+      <text x="-104" y="-58" fill="#fb923c">80%</text>
+      <text x="58" y="-34" fill="#f87171">95%</text>
+      <text x="34" y="58" fill="#ffffff" font-size="12" letter-spacing="2">PTV</text>
+    </g>
+  </g>
+
+  <!-- left accent bar -->
+  <rect x="56" y="52" width="6" height="216" rx="3" fill="#fbbf24"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="88" y="82" font-size="17" font-weight="700" letter-spacing="5" fill="#fbbf24">MEDICAL PHYSICS · IMAGING · AI</text>
+    <text x="86" y="146" font-size="50" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)">Hafizur Rahman Chowdhury</text>
+    <text x="88" y="188" font-size="27" font-weight="600" fill="#dbeafe">Medical Physicist and Biomedical Engineer</text>
+    <text x="88" y="222" font-size="20" fill="#93c5fd">Tampere University · Tampere, Finland</text>
+
+    <g font-size="17" font-weight="700">
+      <rect x="88" y="244" width="178" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.65"/>
+      <text x="177" y="268" text-anchor="middle" fill="#ffffff">45+ projects</text>
+      <rect x="280" y="244" width="196" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.65"/>
+      <text x="378" y="268" text-anchor="middle" fill="#ffffff">6 publications</text>
+      <rect x="490" y="244" width="300" height="36" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#4ade80" stroke-opacity="0.65"/>
+      <text x="640" y="268" text-anchor="middle" fill="#ffffff">Thesis: 8.19 vs 6.28 µm, p = 0.033</text>
+    </g>
+  </g>
+</svg>
