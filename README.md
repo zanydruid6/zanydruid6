@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Hafizur Rahman Chowdhury, Medical Physicist and Biomedical Engineer, Tampere University" width="100%"/>
+<img src="banner.svg" alt="Hafizur Rahman Chowdhury, Medical Physics and Biomedical Instrumentation Graduate, Tampere University" width="100%"/>
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 ## 👋 About me
 
-I am a **Medical Physicist and Biomedical Engineer** based in **Tampere, Finland**, with a master's in **Medical Physics and Biomedical Instrumentation from Tampere University** and a bachelor's in **Electrical and Electronics Engineering from American International University-Bangladesh**.
+I am a **Medical Physics and Biomedical Instrumentation graduate** based in **Tampere, Finland**, with a master's in **Medical Physics and Biomedical Instrumentation from Tampere University** and a bachelor's in **Electrical and Electronics Engineering from American International University-Bangladesh**.
 
 I build quantitative tools across **3D medical imaging, radiation physics, radiotherapy QA, biomedical signal processing, robotics, and industrial design**: from micro-CT surface roughness measurement of pancreatic ducts, to browser-based radiation shielding CAD, to patient-specific 3D-printable bolus design.
 
