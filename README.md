@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafizur-rahman-chowdhury-96387b192)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--8128--5737-a6ce39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-8128-5737)
 [![Email](https://img.shields.io/badge/Email-Contact-fbbf24?style=for-the-badge&logo=gmail&logoColor=050d24)](mailto:hafizur.chowdhury2802@gmail.com)
-[![Website](https://img.shields.io/badge/Website-Portfolio-050d24?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/hafizur-rahman-chowdhury-website-fl6xnxixhxhbfxvf/J-T7_PRyczNRsrXCqI4AZTmHxGAXWmJ9fR0SXD6xeaM)
+[![Website](https://img.shields.io/badge/Website-Portfolio-050d24?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zanydruid6.github.io/)
 [![Tampere](https://img.shields.io/badge/Tampere-Finland-38bdf8?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/zanydruid6)
 
 </div>
@@ -136,7 +136,7 @@ Also in my portfolio: **RadShield** (radiation safety assistant with BED/EQD2 ca
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--8128--5737-a6ce39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-8128-5737)
 [![Email](https://img.shields.io/badge/hafizur.chowdhury2802@gmail.com-fbbf24?style=for-the-badge&logo=gmail&logoColor=050d24)](mailto:hafizur.chowdhury2802@gmail.com)
 
-**Personal website:** [Website / Portfolio](https://muse.ai/s/hafizur-rahman-chowdhury-website-fl6xnxixhxhbfxvf/J-T7_PRyczNRsrXCqI4AZTmHxGAXWmJ9fR0SXD6xeaM)
+**Personal website:** [Website / Portfolio](https://zanydruid6.github.io/)
 
 **Open to PhD and job opportunities in medical imaging, computational diagnostics, and healthcare innovation.**
 
